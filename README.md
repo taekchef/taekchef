@@ -1,19 +1,36 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg"><img src="assets/hello-light.svg" width="800" alt="taekchef · gaming, token wasting"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg"><img src="assets/hello-light.svg" width="800" alt="taekchef · gaming, token wasting · Flower 字符花"></picture>
 
-<a href="https://github.com/WroughtMind/weibei"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/weibei-dark.svg"><img src="assets/weibei-light.svg" width="800" alt="weibei：阅读、对话、笔记，在同一个窗口。"></picture></a><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flower-harness-dark.svg"><img src="assets/flower-harness-light.svg" width="800" alt="Flower Harness：一朵按真实日期生长的 ASCII 花。本地项目。"></picture><br>
-<a href="https://github.com/omdsh-dev/dsh-genui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dsh-genui-dark.svg"><img src="assets/dsh-genui-light.svg" width="800" alt="DSH / GenUI：让 AI 回复长出可以操作的界面。"></picture></a><br>
-<a href="https://github.com/omdsh-dev/dsh-annotation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dsh-annotation-dark.svg"><img src="assets/dsh-annotation-light.svg" width="800" alt="DSH / Annotation：选中文字，带着批注继续对话。"></picture></a><br>
-<a href="https://github.com/taekchef/claude-code-zh-cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-code-zh-cn-dark.svg"><img src="assets/claude-code-zh-cn-light.svg" width="800" alt="Claude Code · 中文：Claude Code 简体中文本地化。"></picture></a><br>
-<a href="https://github.com/taekchef/cleaver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cleaver-dark.svg"><img src="assets/cleaver-light.svg" width="800" alt="Cleaver：从产品里拆出可执行的提示词。"></picture></a><br>
-<a href="https://github.com/taekchef/agent-nocturne"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agent-nocturne-dark.svg"><img src="assets/agent-nocturne-light.svg" width="800" alt="Agent Nocturne：用 MacBook 键盘背光感知助手的工作状态。"></picture></a><br>
+### [weibei](https://github.com/WroughtMind/weibei)
+读、问、记，在同一个窗口。原生 macOS 阅读与笔记工作台。
+
+<a href="https://github.com/WroughtMind/weibei"><img src="assets/weibei-workspace.webp" width="800" alt="weibei 真实界面：阅读、对话和笔记并排显示"></a>
+
+### Flower Harness
+一朵按真实日期生长的 ASCII 花。安静常驻，保留自己的生长经历。
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flower-garden-dark.svg"><img src="assets/flower-garden-light.svg" width="800" alt="Flower Harness 实际渲染器生成的雏菊、波斯菊和鸢尾样株"></picture>
+
+<sub>本地项目 · 渲染样株，不是个人生长记录。</sub>
+
+### DSH 插件
+
+<p><a href="https://github.com/omdsh-dev/dsh-genui"><img src="assets/dsh-showcase.png" width="49%" alt="GenUI 实际界面：回复中的布局与可操作组件"></a> <a href="https://github.com/omdsh-dev/dsh-annotation"><img src="assets/dsh-annotation-editor.png" width="49%" alt="Annotation 实际界面：选中文字后添加批注"></a></p>
+
+**[GenUI](https://github.com/omdsh-dev/dsh-genui)** — 让 AI 回复长出可操作的界面。  
+**[Annotation](https://github.com/omdsh-dev/dsh-annotation)** — 选中文字，带着批注继续对话。
+
+---
+
+[Claude Code · 中文](https://github.com/taekchef/claude-code-zh-cn) — 简体中文本地化。  
+[Cleaver](https://github.com/taekchef/cleaver) — 把产品拆成可执行的提示词。  
+[Agent Nocturne](https://github.com/taekchef/agent-nocturne) — 用键盘背光感知助手的工作状态。
 
 ### 最近在折腾
 
-- `2026-09-16` · [taekchef/claude-code-zh-cn](https://github.com/taekchef/claude-code-zh-cn)
-- `2026-09-16` · [WroughtMind/weibei](https://github.com/WroughtMind/weibei)
-- `2026-09-16` · [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui)
-- `2026-09-15` · [omdsh-dev/dsh-annotation](https://github.com/omdsh-dev/dsh-annotation)
+- `2026-09-16` · [官网：将下载纸签展开为版本与安装面板](https://github.com/WroughtMind/weibei/pull/483) — weibei
+- `2026-09-15` · [修复横排卡片内图表宽度收缩](https://github.com/omdsh-dev/dsh-genui/pull/173) — dsh-genui
+- `2026-09-15` · [chore: 批注 preview 适配 DSH 0.1.6-alpha.1](https://github.com/omdsh-dev/dsh-annotation/pull/59) — dsh-annotation
+- `2026-09-14` · [fix: v2.16.1 保留 CC Switch 配置并补齐离线安装指南](https://github.com/taekchef/claude-code-zh-cn/pull/246) — claude-code-zh-cn
 
 <details>
 <summary>这一年的贡献记录</summary>
