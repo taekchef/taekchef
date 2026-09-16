@@ -7,7 +7,6 @@ PROJECTS = [
 ('WroughtMind/weibei','weibei','阅读、对话、笔记，在同一个窗口。','read'),
 ('omdsh-dev/dsh-genui','DSH / GenUI','让 AI 回复长出可以操作的界面。','genui'),
 ('omdsh-dev/dsh-annotation','DSH / Annotation','选中文字，带着批注继续对话。','annotation'),
-('omdsh-dev/DSH-better-sidebar','DSH / Better Sidebar','文件、终端、Git 与子代理的侧边工作区。','sidebar'),
 ('taekchef/claude-code-zh-cn','Claude Code · 中文','Claude Code 简体中文本地化。','terminal'),
 ('taekchef/cleaver','Cleaver','从产品里拆出可执行的提示词。','cleave'),
 ('taekchef/agent-nocturne','Agent Nocturne','用 MacBook 键盘背光感知助手的工作状态。','keys')]
@@ -57,9 +56,6 @@ for i,(path,title,desc,kind) in enumerate(PROJECTS):
     elif kind=='annotation':
         art+=text(0,25,'read. select. ask.',12,'var(--muted)')+rect(36,10,43,20,'var(--accent)',2,'opacity=".2" class="pulse"')
         art+='<path d="M56 30V46H120" fill="none" stroke="var(--accent)"/>'+text(66,62,'+ note',12)
-    elif kind=='sidebar':
-        art+=rect(0,7,138,50,'var(--paper)',3,'stroke="var(--muted)" stroke-width=".6"')+rect(6,13,29,38,'var(--accent)',2,'opacity=".3"')
-        art+=text(45,30,'files / git',11,'var(--muted)')+text(45,46,'> _',12,'var(--accent)', 'class="type"')
     elif kind=='terminal':
         art+=rect(0,7,138,50,'var(--paper)',3)+text(10,27,'> claude',12,'var(--muted)')+text(10,47,'你好，世界。',13)+rect(110,35,5,13,'var(--accent)',extra='class="pulse"')
     elif kind=='cleave':
