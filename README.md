@@ -27,10 +27,10 @@
 
 ### 最近在折腾
 
-- `2026-09-16` · [官网：将下载纸签展开为版本与安装面板](https://github.com/WroughtMind/weibei/pull/483) — weibei
-- `2026-09-15` · [修复横排卡片内图表宽度收缩](https://github.com/omdsh-dev/dsh-genui/pull/173) — dsh-genui
+- `2026-09-17` · [feat: render a real newline in text fields as a line break](https://github.com/omdsh-dev/dsh-genui/pull/182) — dsh-genui
+- `2026-09-17` · [按需加载 GenUI 进阶规格，精简常用提示词](https://github.com/WroughtMind/weibei/pull/497) — weibei
+- `2026-09-16` · [v2.17.0：CC 升级后启动前自动恢复汉化](https://github.com/taekchef/claude-code-zh-cn/pull/247) — claude-code-zh-cn
 - `2026-09-15` · [chore: 批注 preview 适配 DSH 0.1.6-alpha.1](https://github.com/omdsh-dev/dsh-annotation/pull/59) — dsh-annotation
-- `2026-09-14` · [fix: v2.16.1 保留 CC Switch 配置并补齐离线安装指南](https://github.com/taekchef/claude-code-zh-cn/pull/246) — claude-code-zh-cn
 
 <details>
 <summary>这一年的贡献记录</summary>
