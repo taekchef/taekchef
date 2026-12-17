@@ -16,7 +16,7 @@
 <a href="https://github.com/WroughtMind/weibei/pull/591" title="2026-12-11 · 魏碑 · 调整课程、阅读与笔记菜单，简化设置里的模型连接"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-3-dark.svg"><img src="assets/update-3-light.svg" width="100%" height="44" alt="12.11 · 魏碑 · 调整菜单，简化模型连接"></picture></a><br>
 <a href="https://github.com/WroughtMind/weibei/pull/587" title="2026-12-10 · 魏碑 · 让课程卡片整体重排，并区分八组明暗底色"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-4-dark.svg"><img src="assets/update-4-light.svg" width="100%" height="44" alt="12.10 · 魏碑 · 重排课程卡片，区分明暗底色"></picture></a></p>
 
-### 过去一年 · 5,077 次贡献
+### 过去一年 · 5,078 次贡献
 <!-- activity:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="过去一年的 GitHub 贡献日历"></picture>
