@@ -1,40 +1,22 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg"><img src="assets/hello-light.svg" width="800" alt="taekchef · gaming, token wasting · Flower 字符花"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" height="86" alt="taekchef · gaming, token wasting."></picture>
 
-### [weibei](https://github.com/WroughtMind/weibei)
-读、问、记，在同一个窗口。原生 macOS 阅读与笔记工作台。
+<p align="center"><a href="https://github.com/WroughtMind/weibei"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/weibei.webp" width="60%"><img src="assets/weibei.webp" width="100%" alt="魏碑 · 在 Mac 上读书、提问、做笔记。"></picture></a>&ensp; <a href="./flower-harness.md"><picture><source media="(prefers-reduced-motion: reduce) and (min-width: 940px), (prefers-reduced-motion: reduce) and (min-width: 650px) and (max-width: 767px)" srcset="assets/flower.svg#still" width="38%"><source media="(prefers-reduced-motion: reduce)" srcset="assets/flower.svg#still" width="100%"><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/flower.svg" width="38%"><img src="assets/flower.svg" width="100%" alt="Flower Harness · 用字符种的花，跟着日历慢慢长。"></picture></a></p>
 
-<a href="https://github.com/WroughtMind/weibei"><img src="assets/weibei-workspace.webp" width="800" alt="weibei 真实界面：阅读、对话和笔记并排显示"></a>
+<p align="center"><a href="https://wroughtmind.github.io/creditia/"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/creditia.webp" width="99%"><img src="assets/creditia-small.webp" width="100%" alt="Creditia · 按编程工具统计代码归属。图中展示官网示例占比。"></picture></a></p>
 
-### Flower Harness
-一朵按真实日期生长的 ASCII 花。安静常驻，保留自己的生长经历。
+<p align="center"><a href="https://github.com/taekchef/claude-code-zh-cn"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/claude-code.webp" width="36%"><img src="assets/claude-code.webp" width="100%" alt="Claude Code 中文 · 把终端里的菜单和提示翻成中文。"></picture></a>&ensp; <a href="https://github.com/omdsh-dev/dsh-genui"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/genui.webp" width="62%"><img src="assets/genui-small.webp" width="100%" alt="GenUI · 为 DSH 设计的生成式 UI，展示日期选择、明暗开关、柱状图、环形图、选色器和视图切换"></picture></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flower-garden-dark.svg"><img src="assets/flower-garden-light.svg" width="800" alt="Flower Harness 实际渲染器生成的雏菊、波斯菊和鸢尾样株"></picture>
+<p align="center"><a href="https://wroughtmind.github.io/"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/wroughtmind.webp" width="99%"><img src="assets/wroughtmind-small.webp" width="100%" alt="WroughtMind · experience a dream"></picture></a></p>
 
-<sub>本地项目 · 渲染样株，不是个人生长记录。</sub>
+<!-- activity:start -->
+### <a href="./activity.md" title="近期改动 · 查看全部 14 条记录"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/updates-dark.svg"><img src="assets/updates-light.svg" width="100%" height="29" alt="近期改动 · 查看全部 14 条记录"></picture></a>
 
-### DSH 插件
+<p><a href="https://github.com/omdsh-dev/dsh-genui/pull/507" title="2026-12-15 · GenUI · release: GenUI 0.18.1 支持 DSH 0.3，恢复 dsh-go 原生面板状态"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-1-dark.svg"><img src="assets/update-1-light.svg" width="100%" height="69" alt="12.15 · GenUI · 支持 DSH 0.3，减少长会话扫描"></picture></a><br>
+<a href="https://github.com/WroughtMind/weibei/pull/596" title="2026-12-14 · 魏碑 · 发布魏碑 0.0.9，修复输入预测错位和阅读、笔记列表卡顿"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-2-dark.svg"><img src="assets/update-2-light.svg" width="100%" height="69" alt="12.14 · 魏碑 · 修复输入预测错位和笔记列表卡顿"></picture></a><br>
+<a href="https://github.com/WroughtMind/weibei/pull/591" title="2026-12-11 · 魏碑 · 调整课程、阅读与笔记菜单，简化设置里的模型连接"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-3-dark.svg"><img src="assets/update-3-light.svg" width="100%" height="44" alt="12.11 · 魏碑 · 调整菜单，简化模型连接"></picture></a><br>
+<a href="https://github.com/WroughtMind/weibei/pull/587" title="2026-12-10 · 魏碑 · 让课程卡片整体重排，并区分八组明暗底色"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-4-dark.svg"><img src="assets/update-4-light.svg" width="100%" height="44" alt="12.10 · 魏碑 · 重排课程卡片，区分明暗底色"></picture></a></p>
 
-<p><a href="https://github.com/omdsh-dev/dsh-genui"><img src="assets/dsh-showcase.png" width="49%" alt="GenUI 实际界面：回复中的布局与可操作组件"></a> <a href="https://github.com/omdsh-dev/dsh-annotation"><img src="assets/dsh-annotation-editor.png" width="49%" alt="Annotation 实际界面：选中文字后添加批注"></a></p>
+### 过去一年 · 5,077 次贡献
+<!-- activity:end -->
 
-**[GenUI](https://github.com/omdsh-dev/dsh-genui)** — 让 AI 回复长出可操作的界面。  
-**[Annotation](https://github.com/omdsh-dev/dsh-annotation)** — 选中文字，带着批注继续对话。
-
----
-
-[Claude Code · 中文](https://github.com/taekchef/claude-code-zh-cn) — 简体中文本地化。  
-[Cleaver](https://github.com/taekchef/cleaver) — 把产品拆成可执行的提示词。  
-[Agent Nocturne](https://github.com/taekchef/agent-nocturne) — 用键盘背光感知助手的工作状态。
-
-### 最近在折腾
-
-- `2026-09-18` · [docs: document the opt-in fenceFeedback config (#160)](https://github.com/omdsh-dev/dsh-genui/pull/189) — dsh-genui
-- `2026-09-18` · [对齐系统提示词与代码：来源标签、能力行与选区去重](https://github.com/WroughtMind/weibei/pull/503) — weibei
-- `2026-09-16` · [v2.17.0：CC 升级后启动前自动恢复汉化](https://github.com/taekchef/claude-code-zh-cn/pull/247) — claude-code-zh-cn
-- `2026-09-15` · [chore: 批注 preview 适配 DSH 0.1.6-alpha.1](https://github.com/omdsh-dev/dsh-annotation/pull/59) — dsh-annotation
-
-<details>
-<summary>这一年的贡献记录</summary>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="800" alt="过去一年真实贡献记录，每日更新"></picture>
-
-</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="过去一年的 GitHub 贡献日历"></picture>
