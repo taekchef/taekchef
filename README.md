@@ -9,14 +9,14 @@
 <p align="center"><a href="https://wroughtmind.github.io/"><picture><source media="(min-width: 940px), (min-width: 650px) and (max-width: 767px)" srcset="assets/wroughtmind.webp" width="99%"><img src="assets/wroughtmind-small.webp" width="100%" alt="WroughtMind · experience a dream"></picture></a></p>
 
 <!-- activity:start -->
-### <a href="./activity.md" title="近期改动 · 查看全部 14 条记录"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/updates-dark.svg"><img src="assets/updates-light.svg" width="100%" height="29" alt="近期改动 · 查看全部 14 条记录"></picture></a>
+### <a href="./activity.md" title="近期改动 · 查看全部 22 条记录"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/updates-dark.svg"><img src="assets/updates-light.svg" width="100%" height="29" alt="近期改动 · 查看全部 22 条记录"></picture></a>
 
-<p><a href="https://github.com/omdsh-dev/dsh-genui/pull/507" title="2026-12-15 · GenUI · release: GenUI 0.18.1 支持 DSH 0.3，恢复 dsh-go 原生面板状态"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-1-dark.svg"><img src="assets/update-1-light.svg" width="100%" height="69" alt="12.15 · GenUI · 支持 DSH 0.3，减少长会话扫描"></picture></a><br>
-<a href="https://github.com/WroughtMind/weibei/pull/596" title="2026-12-14 · 魏碑 · 发布魏碑 0.0.9，修复输入预测错位和阅读、笔记列表卡顿"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-2-dark.svg"><img src="assets/update-2-light.svg" width="100%" height="69" alt="12.14 · 魏碑 · 修复输入预测错位和笔记列表卡顿"></picture></a><br>
-<a href="https://github.com/WroughtMind/weibei/pull/591" title="2026-12-11 · 魏碑 · 调整课程、阅读与笔记菜单，简化设置里的模型连接"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-3-dark.svg"><img src="assets/update-3-light.svg" width="100%" height="44" alt="12.11 · 魏碑 · 调整菜单，简化模型连接"></picture></a><br>
-<a href="https://github.com/WroughtMind/weibei/pull/587" title="2026-12-10 · 魏碑 · 让课程卡片整体重排，并区分八组明暗底色"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-4-dark.svg"><img src="assets/update-4-light.svg" width="100%" height="44" alt="12.10 · 魏碑 · 重排课程卡片，区分明暗底色"></picture></a></p>
+<p><a href="https://github.com/taekchef/dsh-genui-alpha/commit/edfef434ae838b2869f9698b0c79f03cd9c39045" title="2026-12-30 · dsh-genui-alpha · 同步 GenUI Live dev.32 开发快照 · 分段声明、组件参考与联动示例"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-1-dark.svg"><img src="assets/update-1-light.svg" width="100%" height="109" alt="12.30 · dsh-genui-alpha · 同步 GenUI Live dev.32 开发快照 · 分段声明、组件参考与联动示例"></picture></a><br>
+<a href="https://github.com/omdsh-dev/dsh-genui/pull/580" title="2026-12-30 · GenUI · CI：自动重试未分配到运行器的发布 Mac，并行检查宿主 API"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-2-dark.svg"><img src="assets/update-2-light.svg" width="100%" height="89" alt="12.30 · GenUI · 自动重试未分配到运行器的发布 Mac"></picture></a><br>
+<a href="https://github.com/omdsh-dev/dsh-genui/pull/579" title="2026-12-29 · GenUI · 发布 0.23.0，支持图表联动并保护工具库和导出数据"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-3-dark.svg"><img src="assets/update-3-light.svg" width="100%" height="64" alt="12.29 · GenUI · 支持图表联动并保护工具库和导出数据"></picture></a><br>
+<a href="https://github.com/taekchef/steam-review-sales/commit/a7bbf40beccd79e90fbbbebccbe80e61322c87ac" title="2026-12-29 · steam-review-sales · 重写项目首页与复现说明，加入可复算的研究图和代码索引"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-4-dark.svg"><img src="assets/update-4-light.svg" width="100%" height="69" alt="12.29 · steam-review-sales · 重写项目首页与复现说明"></picture></a></p>
 
-### 过去一年 · 5,078 次贡献
+### 过去一年 · 6,245 次贡献
 <!-- activity:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="过去一年的 GitHub 贡献日历"></picture>
