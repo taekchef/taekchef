@@ -16,7 +16,7 @@
 <a href="https://github.com/omdsh-dev/dsh-genui/pull/579" title="2026-12-29 · GenUI · 发布 0.23.0，支持图表联动并保护工具库和导出数据"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-3-dark.svg"><img src="assets/update-3-light.svg" width="100%" height="64" alt="12.29 · GenUI · 支持图表联动并保护工具库和导出数据"></picture></a><br>
 <a href="https://github.com/taekchef/steam-review-sales/commit/a7bbf40beccd79e90fbbbebccbe80e61322c87ac" title="2026-12-29 · steam-review-sales · 重写项目首页与复现说明，加入可复算的研究图和代码索引"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/update-4-dark.svg"><img src="assets/update-4-light.svg" width="100%" height="69" alt="12.29 · steam-review-sales · 重写项目首页与复现说明"></picture></a></p>
 
-### 过去一年 · 6,245 次贡献
+### 过去一年 · 6,246 次贡献
 <!-- activity:end -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" width="100%" alt="过去一年的 GitHub 贡献日历"></picture>
